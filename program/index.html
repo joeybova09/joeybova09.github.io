@@ -240,9 +240,16 @@
   .hero.prog .hero-inner{max-width:980px;margin:0 auto;text-align:center}
   .hero.prog h1{font-size:clamp(36px,5.2vw,68px);max-width:20ch;margin:26px auto 18px}
   .hero.prog .watch{color:var(--muted-on-navy);font-size:17px;margin-bottom:20px}
-  .checks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+  .checks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
   .checks span{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(217,180,92,.12);color:var(--bone);border:1px solid rgba(217,180,92,.3)}
   .checks svg{color:var(--gold)}
+  .proof{display:flex;justify-content:center;gap:14px;margin:0 auto 22px;max-width:720px}
+  .proof div{flex:1;padding:12px 10px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid var(--hair-dark)}
+  .proof b{display:block;font-size:30px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+  .proof span{display:block;font-size:12.5px;line-height:1.3;color:var(--muted-on-navy);margin-top:5px}
+  .hero.prog .hero-cta{margin-bottom:10px}
+  .hero.prog .under{margin-bottom:30px}
+  @media (max-width:640px){.proof{gap:8px;margin-bottom:20px}.proof div{padding:10px 6px}.proof b{font-size:22px}.proof span{font-size:11px}.hero.prog .checks{display:none}}
   .vid{position:relative;width:100%;max-width:380px;margin:0 auto 38px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;border:1px solid var(--hair-dark);background:#0C1322;box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
   .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;cursor:pointer;background:#0C1322}
@@ -316,16 +323,16 @@
   @media (max-width:900px){.tools{grid-template-columns:1fr 1fr;gap:12px}.tool .art{height:64px;font-size:17px;padding:0 10px}.tool .body{padding:12px 12px 14px}.tool .meta{font-size:9px;letter-spacing:.1em;margin-bottom:6px}.tool .tag{font-size:9px;padding:3px 6px}.tool h3{font-size:14px;line-height:1.25}.tool p{font-size:12.5px;line-height:1.4}}
   @media (max-width:640px){.stack{padding:28px 20px}.row{font-size:15px}.row .ln{display:none}.row span:first-child{flex:1}.guarbox{padding:34px 22px}.final .panel{padding:30px 22px}}
 
-  /* mobile hero: video on the first screen */
+  /* mobile hero: proof and button on the first screen, video under */
   @media (max-width:640px){
     .hero.prog{padding:96px 0 56px}
     .hero.prog .hero-inner{display:flex;flex-direction:column;align-items:center}
     .hero.prog .pill,.hero.prog .watch{display:none}
     .hero.prog h1{order:1;font-size:30px;line-height:1.08;margin:0 auto 18px;max-width:17ch}
-    .hero.prog .vid{order:2;max-width:300px;margin:0 auto 22px}
-    .hero.prog .hero-inner>div.reveal:not(.vid):not(.checks){order:3}
-    .hero.prog .under{order:4}
-    .hero.prog .checks{order:5;margin:22px 0 0}
+    .hero.prog .proof{order:2;width:100%}
+    .hero.prog .hero-cta{order:3}
+    .hero.prog .under{order:4;margin:12px 0 24px}
+    .hero.prog .vid{order:5;max-width:300px;margin:0 auto}
   }
 </style>
 <!-- Meta Pixel -->
@@ -363,8 +370,11 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <div class="wrap hero-inner">
       <span class="pill reveal">INTENZO · 6-Week Ads Program</span>
       <h1 class="reveal">Build your own Meta ads system in 6 weeks <span class="it foil">and stop renting results from an agency.</span></h1>
+            <div class="checks reveal"><span><svg viewBox="0 0 16 16" width="13" height="13"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Built inside your own account</span><span><svg viewBox="0 0 16 16" width="13" height="13"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Your current ads keep running</span></div>
+      <div class="proof reveal"><div><b class="foil">$67K</b><span>in one month for a skincare brand</span></div><div><b class="foil">10.98x</b><span>return for a denim brand</span></div><div><b class="foil">$2K</b><span>in a single day for a home decor brand</span></div></div>
+      <div class="reveal hero-cta"><a href="https://calendly.com/joeybova/program-call" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Book a Call</a></div>
+      <p class="under reveal"><b>3 founding client spots</b> · ecommerce brands doing $10k to $50k a month</p>
       <p class="watch reveal">Watch the video below to see how it works.</p>
-      <div class="checks reveal"><span><svg viewBox="0 0 16 16" width="13" height="13"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Built inside your own account</span><span><svg viewBox="0 0 16 16" width="13" height="13"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Your current ads keep running</span></div>
       <div class="vid reveal" id="vid">
         <video id="vsl" src="vsl.mp4" poster="vsl-poster.jpg" muted autoplay playsinline preload="auto"></video>
         <button class="vsl-unmute" id="vslUnmute" type="button" aria-label="Turn on sound and start from the beginning">
@@ -375,8 +385,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <div class="vsl-paused" id="vslPaused"><span><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
         <div class="vsl-bar"><i id="vslBar"></i></div>
       </div>
-      <div class="reveal"><a href="https://calendly.com/joeybova/program-call" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Book a Call</a></div>
-      <p class="under reveal"><b>3 founding client spots</b> · ecommerce brands doing $10k to $50k a month</p>
     </div>
   </section>
 
